@@ -1,8 +1,8 @@
 {
   "_meta": {
     "name": "VPN Screener: рабочие узлы из JSON-подписок",
-    "generated": "2026-11-26 07:53:21",
-    "count": 4
+    "generated": "2026-11-30 10:16:20",
+    "count": 1
   },
   "log": {
     "loglevel": "warning"
@@ -26,10 +26,7 @@
       "settings": {
         "default": "screen-001",
         "outbounds": [
-          "screen-001",
-          "screen-002",
-          "screen-003",
-          "screen-004"
+          "screen-001"
         ]
       }
     },
@@ -39,11 +36,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "193.42.109.29",
-            "port": 443,
+            "address": "r8.pythonmakemigreat.wiki",
+            "port": 8443,
             "users": [
               {
-                "id": "db4b5d79-a741-41c8-9769-c1ba3d7ac374",
+                "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
                 "encryption": "none"
               }
             ]
@@ -58,166 +55,22 @@
         },
         "xhttpSettings": {
           "path": "/",
-          "host": "mama1455.baklajann.ru",
-          "mode": "auto",
+          "mode": "packet-up",
           "extra": {
-            "mode": "packet-up",
-            "path": "/",
+            "xPaddingBytes": "100-500",
+            "scMaxEachPostBytes": "500000-1000000",
+            "scMinPostsIntervalMs": "20-40",
+            "scMaxBufferedPosts": 10,
             "xmux": {
-              "maxConnections": 4,
-              "maxConcurrency": 0,
-              "cMaxReuseTimes": 0,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "hKeepAlivePeriod": 0
+              "maxConnections": "3"
             }
           }
         },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "mama1455.baklajann.ru",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "h3",
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
-      "tag": "screen-002",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "193.42.109.29",
-            "port": 443,
-            "users": [
-              {
-                "id": "db4b5d79-a741-41c8-9769-c1ba3d7ac374",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "mama1455.baklajann.ru",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "path": "/",
-            "xmux": {
-              "maxConnections": 4,
-              "maxConcurrency": 0,
-              "cMaxReuseTimes": 0,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "hKeepAlivePeriod": 0
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "mama1455.baklajann.ru",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "screen-003",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "193.42.109.29",
-            "port": 443,
-            "users": [
-              {
-                "id": "db4b5d79-a741-41c8-9769-c1ba3d7ac374",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "mama542.baklajann.ru",
-          "mode": "auto",
-          "extra": {
-            "mode": "packet-up",
-            "path": "/",
-            "xmux": {
-              "maxConnections": 4,
-              "maxConcurrency": 0,
-              "cMaxReuseTimes": 0,
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000",
-              "hKeepAlivePeriod": 0
-            }
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "mama542.baklajann.ru",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "screen-004",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "92.223.124.62",
-            "port": 443,
-            "users": [
-              {
-                "id": "35f8defb-c734-4ca6-907f-f36a49c6c389",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/sakeneko?ed=2048",
-          "host": "my-site-44imwqft.gcorecdn.com",
-          "mode": "auto",
-          "extra": {
-            "mode": "auto",
-            "xPaddingBytes": "100-1000"
-          }
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "portal.gcore.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2"
-          ]
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cdn.study.golangwikito.cfd",
+          "fingerprint": "firefox",
+          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
         }
       }
     },
