@@ -1,8 +1,8 @@
 {
   "_meta": {
     "name": "VPN Screener: рабочие узлы из JSON-подписок",
-    "generated": "2026-12-01 14:47:55",
-    "count": 2
+    "generated": "2026-12-01 15:18:53",
+    "count": 1
   },
   "log": {
     "loglevel": "warning"
@@ -26,8 +26,7 @@
       "settings": {
         "default": "screen-001",
         "outbounds": [
-          "screen-001",
-          "screen-002"
+          "screen-001"
         ]
       }
     },
@@ -69,52 +68,6 @@
           "serverName": "stream.study.golangwikito.cfd",
           "fingerprint": "firefox",
           "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-        }
-      }
-    },
-    {
-      "tag": "screen-002",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "r1.pythonmakemigreat.wiki",
-            "port": 8443,
-            "users": [
-              {
-                "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "xhttp",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "xhttpSettings": {
-          "path": "/",
-          "host": "fl-b2.golangwikito.cfd",
-          "mode": "packet-up",
-          "extra": {
-            "xmux": {
-              "maxConnections": 3
-            },
-            "xPaddingBytes": "100-500",
-            "scMaxBufferedPosts": 10,
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "20-40"
-          }
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "assets.study.golangwikito.cfd",
-          "fingerprint": "firefox",
-          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "spiderX": "/"
         }
       }
     },
