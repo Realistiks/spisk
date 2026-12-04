@@ -1,7 +1,7 @@
 {
   "_meta": {
     "name": "VPN Screener: рабочие узлы из JSON-подписок",
-    "generated": "2026-12-01 19:12:54",
+    "generated": "2026-12-04 13:53:58",
     "count": 1
   },
   "log": {
@@ -36,7 +36,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "r9.pythonmakemigreat.wiki",
+            "address": "r7.pythonmakemigreat.wiki",
             "port": 8443,
             "users": [
               {
@@ -57,17 +57,21 @@
           "path": "/",
           "mode": "packet-up",
           "extra": {
-            "xPaddingBytes": "100-500",
             "xmux": {
-              "maxConnections": "3"
-            }
+              "maxConnections": 3
+            },
+            "xPaddingBytes": "100-500",
+            "scMaxBufferedPosts": 10,
+            "scMaxEachPostBytes": "500000-1000000",
+            "scMinPostsIntervalMs": "20-40"
           }
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "stream.study.golangwikito.cfd",
-          "fingerprint": "firefox",
-          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+          "serverName": "cdn.study.golangwikito.cfd",
+          "fingerprint": "ios",
+          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
+          "shortId": "40a4b9403abe554c"
         }
       }
     },
