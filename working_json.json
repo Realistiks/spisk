@@ -1,8 +1,8 @@
 {
   "_meta": {
     "name": "VPN Screener: рабочие узлы из JSON-подписок",
-    "generated": "2026-12-04 13:53:58",
-    "count": 1
+    "generated": "2026-12-08 11:32:18",
+    "count": 2
   },
   "log": {
     "loglevel": "warning"
@@ -26,7 +26,8 @@
       "settings": {
         "default": "screen-001",
         "outbounds": [
-          "screen-001"
+          "screen-001",
+          "screen-002"
         ]
       }
     },
@@ -36,11 +37,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "r7.pythonmakemigreat.wiki",
-            "port": 8443,
+            "address": "3ac64dg.msk5.hopnode.icu",
+            "port": 443,
             "users": [
               {
-                "id": "f8d52ece-fad4-478d-875d-df6eed3befa7",
+                "id": "45e66283-51ea-4184-8104-bef27b73b989",
                 "encryption": "none"
               }
             ]
@@ -48,30 +49,52 @@
         ]
       },
       "streamSettings": {
-        "network": "xhttp",
+        "network": "grpc",
         "sockopt": {
           "tcpKeepAliveIdle": 300,
           "tcpKeepAliveInterval": 60
         },
-        "xhttpSettings": {
-          "path": "/",
-          "mode": "packet-up",
-          "extra": {
-            "xmux": {
-              "maxConnections": 3
-            },
-            "xPaddingBytes": "100-500",
-            "scMaxBufferedPosts": 10,
-            "scMaxEachPostBytes": "500000-1000000",
-            "scMinPostsIntervalMs": "20-40"
-          }
+        "grpcSettings": {
+          "serviceName": "df15f9ab7ee1",
+          "multiMode": false
         },
         "security": "reality",
         "realitySettings": {
-          "serverName": "cdn.study.golangwikito.cfd",
-          "fingerprint": "ios",
-          "publicKey": "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI",
-          "shortId": "40a4b9403abe554c"
+          "serverName": "3ac64dg.msk5.hopnode.icu",
+          "publicKey": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
+          "shortId": "36042356472229fd"
+        }
+      }
+    },
+    {
+      "tag": "screen-002",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "132.243.223.7",
+            "port": 443,
+            "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "ajv",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fl.global-cdn.org",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
         }
       }
     },
