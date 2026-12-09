@@ -1,8 +1,8 @@
 {
   "_meta": {
     "name": "VPN Screener: рабочие узлы из JSON-подписок",
-    "generated": "2026-12-08 11:32:18",
-    "count": 2
+    "generated": "2026-12-09 20:44:23",
+    "count": 4
   },
   "log": {
     "loglevel": "warning"
@@ -27,54 +27,21 @@
         "default": "screen-001",
         "outbounds": [
           "screen-001",
-          "screen-002"
+          "screen-002",
+          "screen-003",
+          "screen-004"
         ]
       }
     },
     {
       "tag": "screen-001",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "3ac64dg.msk5.hopnode.icu",
-            "port": 443,
-            "users": [
-              {
-                "id": "45e66283-51ea-4184-8104-bef27b73b989",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "sockopt": {
-          "tcpKeepAliveIdle": 300,
-          "tcpKeepAliveInterval": 60
-        },
-        "grpcSettings": {
-          "serviceName": "df15f9ab7ee1",
-          "multiMode": false
-        },
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "3ac64dg.msk5.hopnode.icu",
-          "publicKey": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "shortId": "36042356472229fd"
-        }
-      }
-    },
-    {
-      "tag": "screen-002",
       "protocol": "trojan",
       "settings": {
         "servers": [
           {
-            "address": "132.243.223.7",
+            "address": "31.77.138.59",
             "port": 443,
-            "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U"
+            "password": "N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K"
           }
         ]
       },
@@ -91,6 +58,117 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "fl.global-cdn.org",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "screen-002",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "nl3-g6k.wcloud.su",
+            "port": 3019,
+            "users": [
+              {
+                "id": "c10d882e-f5e0-4015-9987-c566e43ef8ad",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "grpcSettings": {
+          "serviceName": "grpc",
+          "multiMode": false
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "nl3-g6k.wcloud.su",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "screen-003",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "95.85.224.86",
+            "port": 8445,
+            "users": [
+              {
+                "id": "c88aef5e-f53f-49e8-967e-dae4f4647eb2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/-WvWvu3gqAxUlwuItpDopJav",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "ee.minonvpn.com",
+          "fingerprint": "firefox",
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "screen-004",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "ee.minonvpn.com",
+            "port": 8445,
+            "users": [
+              {
+                "id": "c88aef5e-f53f-49e8-967e-dae4f4647eb2",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "sockopt": {
+          "tcpKeepAliveIdle": 300,
+          "tcpKeepAliveInterval": 60
+        },
+        "xhttpSettings": {
+          "path": "/-WvWvu3gqAxUlwuItpDopJav",
+          "mode": "auto"
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "ee.minonvpn.com",
           "fingerprint": "firefox",
           "alpn": [
             "h2"
