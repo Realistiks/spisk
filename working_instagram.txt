@@ -1,0 +1,1 @@
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@188.225.34.95:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=status27.killershop.shop&fp=firefox&security=reality&pbk=LDGw1H2rNAJEVcuDoS0GdoO7wmPqYasJomO_wH1q5HU&sid=1b2a3f#Бесплатный
