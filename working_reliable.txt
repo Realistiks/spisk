@@ -1,3 +1,9 @@
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http/1.1&path=/api/notes/v128-fi&host=notes128.gazette.help&fp=safari#🇫🇮
 vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=/v1/segment/9f3c1a7be04d2856/Tun|Fetch#🇪🇺
-vless://5009a88b-5980-421b-9fa1-cabafbd706d8@37.139.42.179:443?security=tls&sni=vivozim.vyvoz-musora.cc&alpn=http/1.1&fp=edge&type=ws&path=/e8ws#🇩🇪
+vless://5009a88b-5980-421b-9fa1-cabafbd706d8@37.139.42.179:443?path=%2Fe8ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=ws&allowInsecure=0&sni=vivozim.vyvoz-musora.cc#%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20TG%3A%20%40HardVpn_robot%20t.me%2Frjsxrd
+vless://7391251d-3794-4065-bdb1-45a731bcd38a@212.233.90.107:443?security=reality&sni=www.amd.com&fp=firefox&pbk=E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4&sid=fd1b&type=xhttp&path=/90008b2c3cc8&mode=auto#🇩🇪
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http/1.1&path=/api/notes/v128-fi&host=notes128.gazette.help&fp=edge#🇫🇮
+vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=/&type=grpc#🇷🇺
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@188.225.34.95:443?flow=xtls-rprx-vision&security=reality&sni=status27.killershop.shop&fp=firefox&pbk=LDGw1H2rNAJEVcuDoS0GdoO7wmPqYasJomO_wH1q5HU&sid=1b2a3f#🇳🇱
+vless://e9d0739e-8e5c-4660-8082-aecc169b3ddf@185.86.147.158:443?security=tls&sni=volga-snabservice.ru&alpn=http/1.1&fp=firefox&type=ws&host=volga-snabservice.ru&path=/ws?x=k2#🇩🇪
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.hopnode.icu:443?encryption=none&security=reality&sni=3642abt.pl4.hopnode.icu&fp=firefox&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&type=tcp&headerType=none#🇳🇱_荷兰
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#🇯🇵

@@ -1,1 +1,4 @@
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http/1.1&path=/api/notes/v128-fi&host=notes128.gazette.help&fp=safari#🇫🇮
+vless://7391251d-3794-4065-bdb1-45a731bcd38a@212.233.90.107:443?security=reality&sni=www.amd.com&fp=firefox&pbk=E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4&sid=fd1b&type=xhttp&path=/90008b2c3cc8&mode=auto#🇩🇪
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http/1.1&path=/api/notes/v128-fi&host=notes128.gazette.help&fp=edge#🇫🇮
+vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=/&type=grpc#🇷🇺
+vless://e9d0739e-8e5c-4660-8082-aecc169b3ddf@185.86.147.158:443?security=tls&sni=volga-snabservice.ru&alpn=http/1.1&fp=firefox&type=ws&host=volga-snabservice.ru&path=/ws?x=k2#🇩🇪
